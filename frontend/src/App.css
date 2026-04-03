@@ -1,0 +1,230 @@
+/* ---------------- GLOBAL ---------------- */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fb;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+/* ---------------- HEADINGS ---------------- */
+h1 {
+  color: #333;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+/* ---------------- BUTTON ---------------- */
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: scale(1.05);
+}
+
+/* ---------------- INPUT ---------------- */
+input {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+
+/* ---------------- LOBBY ---------------- */
+.lobby-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.lobby-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ---------------- GAME LAYOUT ---------------- */
+.game-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ---------------- LEFT PANEL ---------------- */
+.game-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* ---------------- PLAYER LIST ---------------- */
+.players {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.player {
+  padding: 5px;
+  border-bottom: 1px solid #eee;
+}
+
+/* ---------------- CANVAS ---------------- */
+canvas {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* ---------------- CHAT ---------------- */
+.chat-box {
+  width: 300px;
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.chat-messages {
+  height: 350px;
+  overflow-y: auto;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 10px;
+  padding-right: 5px;
+}
+
+.chat-input {
+  width: 100%;
+}
+
+/* ---------------- TIMER ---------------- */
+.timer {
+  font-size: 20px;
+  font-weight: bold;
+  color: #e11d48;
+}
+
+/* ---------------- WORD ---------------- */
+.word-box {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+/* ---------------- TOOLBAR ---------------- */
+.tools {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ---------------- END SCREEN ---------------- */
+.game-over {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* CHAT BOX */
+.chat-box {
+  width: 300px;
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* MESSAGES */
+.chat-messages {
+  height: 350px;
+  overflow-y: auto;
+  padding-right: 5px;
+  margin-bottom: 10px;
+}
+
+/* SINGLE MESSAGE */
+.chat-message {
+  padding: 6px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+  background: #f1f5f9;
+  font-size: 14px;
+}
+
+/* INPUT */
+.chat-input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+/* BUTTON */
+.chat-button {
+  margin-top: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+.chat-button:hover {
+  background: #4338ca;
+}
+
+/* CANVAS WRAPPER */
+.canvas-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CANVAS */
+.canvas {
+  background: white;
+  border-radius: 12px;
+  border: 2px solid #ddd;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  cursor: crosshair;
+}
+
+/* CLEAR BUTTON */
+.clear-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #dc2626;
+}
